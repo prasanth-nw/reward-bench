@@ -1,0 +1,7 @@
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8",
+  "base_commit_sha": "95749e7f28e49e5b43d4414f10e65cb33f66ffcd",
+  "prompts": {}
+}
